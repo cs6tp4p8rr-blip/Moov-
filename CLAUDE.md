@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project status
 
-This repository (`Moov-`) is currently empty — no commits, source files, or configuration exist yet. There is no build system, test suite, or application code to document.
+This repository (`Moov-`) contains no source files or configuration yet — the only commit is this placeholder `CLAUDE.md`. There is no build system, test suite, or application code to document.
 
 ## Guidance for future work
 
